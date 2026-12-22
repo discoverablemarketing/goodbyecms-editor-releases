@@ -1,0 +1,1 @@
+# goodbyecms-editor-releases
