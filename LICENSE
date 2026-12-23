@@ -1,0 +1,19 @@
+Copyright (c) 2026 Discoverable Marketing. All rights reserved.
+
+This license covers the GoodbyeCMS Localhost Editor (the "App"), including its source code.
+
+The App is free to use. You may install and run it on computers you own or control, for personal or business work.
+
+Unless the law allows it or we agree in writing, you may not:
+- share, publish or redistribute the App or any part of it
+- sell, rent or sublicense it
+- make or share a changed copy, or a product based on it
+- remove this notice or pass the App off as your own
+
+Third-party parts of the App, such as Electron, Chromium, Lighthouse and puppeteer-core, stay under their own licenses. This license does not cover them.
+
+The Terms of Service at https://www.goodbyecms.com/terms/ also apply, including their warranty and liability terms.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+Contact: chris@goodbyecms.com
